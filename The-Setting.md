@@ -10,4 +10,4 @@ Most of this will be fleshed out as we actually play the game.
 
 The nearby antagonistic realm is one populated by **orcs** & **goblins**. They're not evil, just from a culture that's been politically at odds with the human's for a long time. There's a reasonable number of them present in the Kingdom, though they're sometimes viewed with suspicion if they're in large groups.
 
-There's also a range of other minor species & cultures befitting a fantasy setting; gnomes, kobolds, fauns, trolls, and so on.
+There's also a range of other minor species befitting a fantasy setting: gnomes, kobolds, fauns, trolls, and so on; and there's a range of cultural norms within each group.
