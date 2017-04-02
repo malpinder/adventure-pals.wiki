@@ -17,13 +17,14 @@ If you're unsure, pick a character who is like yourself, or like the person you 
 
 ## Pick a species and name
 
-You can play a character ofany species listed in [[The Setting]] - human, elf, dwarf, dragonborn, halfling, or orc. (You can also play anything that you can convince me fits into - a fawn, a kobold, a cat-person traveler from the Beyond Lands - if it can be mechanically a class in one of the books.)
+You can play a character of any species listed in [[The Setting]] - human, elf, dwarf, dragonborn, halfling, goblin, or orc. (You can also play anything that you can convince me fits into the genre - a fawn, a kobold, a cat-person traveler from the Beyond Lands - if it can be mechanically a class in one of the books.)
 
 - Humans are flexible and can be and often are every role
 - Elves are good at magic, archery and stabbing
 - Dwarfs are good at Tradition, and traditionally hit things with hammers
 - Dragonborn are good at fighting and convincing people
 - Halflings are good at fighting and convincing people, but from lower down
+- Goblins are good at magic and getting out of trouble
 - Orcs are good at hitting and stabbing things
 
 Don't feel constrained by which species works best for which role - pick something you think would be fun to play.
