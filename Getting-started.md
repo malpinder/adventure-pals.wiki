@@ -17,7 +17,7 @@ If you're unsure, pick a character who is like yourself, or like the person you 
 
 ## Pick a species and name
 
-Of the species listed in [[The Setting]], you can play a character who is human, elf, dwarf, dragonborn, halfling, or orc. (You can also play anything that you can convince me fits into the setting - a fawn, a kobold, a cat-person traveler from the Beyond Lands - if it can be mechanically a class in one of the books.)
+You can play a character ofany species listed in [[The Setting]] - human, elf, dwarf, dragonborn, halfling, or orc. (You can also play anything that you can convince me fits into - a fawn, a kobold, a cat-person traveler from the Beyond Lands - if it can be mechanically a class in one of the books.)
 
 - Humans are flexible and can be and often are every role
 - Elves are good at magic, archery and stabbing
