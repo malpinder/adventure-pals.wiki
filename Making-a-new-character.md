@@ -1,4 +1,4 @@
-If you don't know what or who you'd like to play at all, that's fine - let me know and I can make a character fro you. Otherwise, **go through as many or as few of the following steps as you want**, and I'll do whatever's left.
+If you don't know what or who you'd like to play at all, that's fine - let me know and I can make a character for you. Otherwise, **go through as many or as few of the following steps as you want**, and I'll do whatever's left.
 
 ## Pick a character
 
