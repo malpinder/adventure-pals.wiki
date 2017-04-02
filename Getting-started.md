@@ -15,7 +15,7 @@ The core mechanic of D&D is the d20. Once you've decided that you want your char
 
 There might be some numbers to add or subtract - maybe your character is particularly skilled in that area, or I say that the situation is helping or hindering you.
 
-I compare that to another number - maybe your __victim__ opponent's defense score, or a set difficulty rating. If you beat it, you succeed, otherwise, you fail. Both can be exciting parts of the story we're telling! What that success or failure looks like is up for us to decide.
+I compare that to another number - maybe your ~~victim~~ opponent's defense score, or a set difficulty rating. If you beat it, you succeed, otherwise, you fail. Both can be exciting parts of the story we're telling! What that success or failure looks like is up for us to decide.
 
 This leads us on to the other core mechanic of the game - talking to each other to decide what happens. I get final say, but I will definitely be relying on you to drive the stories forward.
 
