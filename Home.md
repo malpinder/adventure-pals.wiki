@@ -4,3 +4,4 @@ Welcome to the Adventure Pals wiki!
 
 * [[Getting started]]
 * [[House Rules]]
+* [[The Setting]]
