@@ -8,6 +8,28 @@ No Warlocks.
 
 Characters who play elves can choose either +2 Wisdom or +2 Intelligence at character creation (to make up for the lack of eladrin.)
 
+## Homebrew races
+
+**Faun**
+
+* Ability Scores: +2 Dexterity, +2 Intelligence
+* Size: Medium
+* Speed: 6 squares
+* Languages: Common, Elven
+* Skill Bonuses: +2 Arcana, +2 History
+* Dilettante Education: You gain training in one additional skill selected from the skill list in Chapter 5.
+* Solid Mind: You gain a +1 racial bonus to your Will defense. In addition, you gain a +5 racial bonus to saving throws against charm effects.
+* Fey Origin: Your ancestors were native to the Feywild, so you are considered a fey creature for the purpose of effects that relate to creature origin.
+* Stott: You can use stott as an encounter power.
+
+**Stott** Faun Racial Power
+
+_With a skip and a hop, you gracefully bounce across the battlefield._
+
+* Encounter ✦ Movement
+* Move Action Personal
+* Effect: Jump up to 6 squares. Enemies along your path do not get opportunity attacks.
+
 # Experience 
 
 Experience is given evenly to every character, including those who aren't present. Bonus experience is available for creative solutions and emphatic roleplaying.
