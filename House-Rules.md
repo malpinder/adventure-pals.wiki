@@ -2,13 +2,15 @@
 
 # Characters
 
-No Eladrin, no Tielfings, no half-elves or half-orcs. Orcs are mechanically half-orcs from PHB2. Goblins are mechanically gnomes from PHB2.
+No Eladrin, no Tielfings, no half-elves or half-orcs.
 
 No Warlocks.
 
 Characters who play elves can choose either +2 Wisdom or +2 Intelligence at character creation (to make up for the lack of eladrin.)
 
 ### Homebrew species
+
+Orcs are mechanically half-orcs from PHB2. Goblins are mechanically gnomes from PHB2.
 
 **Faun**
 
