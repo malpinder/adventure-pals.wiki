@@ -8,7 +8,7 @@ No Warlocks.
 
 Characters who play elves can choose either +2 Wisdom or +2 Intelligence at character creation (to make up for the lack of eladrin.)
 
-## Homebrew races
+### Homebrew species
 
 **Faun**
 
