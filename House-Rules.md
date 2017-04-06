@@ -1,6 +1,6 @@
 # House Rules
 
-# Characters
+## Characters
 
 No Eladrin, no Tielfings, no half-elves or half-orcs.
 
@@ -32,6 +32,12 @@ _With a skip and a hop, you gracefully bounce across the battlefield._
 * Move Action Personal
 * Effect: Jump up to 6 squares. Enemies along your path do not get opportunity attacks.
 
-# Experience 
+## Experience 
 
 Experience is given evenly to every character, including those who aren't present. Bonus experience is available for creative solutions and emphatic roleplaying.
+
+## Equipment
+
+Don't bother keeping track of arrows or bolts, just assume you have enough. (Unless you think it would be cool or funny if you run out, in which case, shoot. Or not.)
+
+Same with rations, you don't have to buy & track those.
