@@ -30,7 +30,7 @@ _With a skip and a hop, you gracefully bounce across the battlefield._
 
 * Encounter ✦ Movement
 * Move Action Personal
-* Effect: Jump up to 6 squares. Enemies along your path do not get opportunity attacks.
+* Effect: Shift up to 6 squares. This movement can cross impenetrable terrain such as pits, but cannot pass through solid objects.
 
 ## Experience 
 
