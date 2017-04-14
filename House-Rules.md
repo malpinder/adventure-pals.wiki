@@ -22,6 +22,7 @@ Orcs are mechanically half-orcs from PHB2. Goblins are mechanically gnomes from 
 * Dilettante Education: You gain training in one additional skill selected from the skill list in Chapter 5.
 * Solid Mind: You gain a +1 racial bonus to your Will defense. In addition, you gain a +5 racial bonus to saving throws against charm effects.
 * Fey Origin: Your ancestors were native to the Feywild, so you are considered a fey creature for the purpose of effects that relate to creature origin.
+* Spring Heeled: You get the _Long Jumper_ feat for free.
 * Stott: You can use stott as an encounter power.
 
 **Stott** Faun Racial Power
@@ -30,7 +31,7 @@ _With a skip and a hop, you gracefully bounce across the battlefield._
 
 * Encounter ✦ Movement
 * Move Action Personal
-* Effect: Shift up to 6 squares. This movement can cross impenetrable terrain such as pits, but cannot pass through solid objects.
+* Effect: Shift a number of squares up to your movement speed. This movement ignores difficult or impenetrable terrain, and you can move through the spaces of enemies your size or smaller.
 
 ## Experience 
 
